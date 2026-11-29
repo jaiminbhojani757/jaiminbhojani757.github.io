@@ -48,3 +48,5 @@ The site uses Google Fonts when online and falls back to Georgia/Arial when font
 ## SEO notes
 
 Replace the canonical URL, JSON-LD profile URL, social links, `robots.txt` and `sitemap.xml` placeholders with the exact final website address before launch. Use real content; meta keywords do not guarantee rankings. Add Google Search Console after publishing.
+
+Portfolio deployment refresh.
