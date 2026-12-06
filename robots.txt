@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://YOUR-GITHUB-USERNAME.github.io/sitemap.xml
+
+Sitemap: https://jaiminbhojani757.github.io/sitemap.xml
