@@ -202,7 +202,73 @@ img{display:block;max-width:100%}a{color:inherit}button{font:inherit}
     margin-bottom: 8px;
 }
 
-</style>
+/* =========================================
+   SKILLS SECTION - INDIVIDUAL SKILL TAGS
+   ========================================= */
+
+#skills .skill-card {
+    min-width: 0;
+}
+
+#skills .skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0;
+}
+
+#skills .skill-tags li {
+    display: inline-block;
+    padding: 6px 10px;
+    max-width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: transparent;
+    color: var(--ink);
+    font-size: .85rem;
+    font-weight: 400;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    transition: border-color .2s ease,
+                background-color .2s ease,
+                color .2s ease;
+}
+
+/* Subtle professional hover effect */
+
+@media (hover: hover) {
+    #skills .skill-tags li:hover {
+        border-color: var(--accent);
+        background-color: var(--accent-soft);
+        color: var(--accent);
+    }
+}
+
+/* Mobile responsive styling */
+
+@media (max-width: 600px) {
+    #skills .skill-tags {
+        gap: 6px;
+        margin-top: 12px;
+    }
+
+    #skills .skill-tags li {
+        padding: 5px 8px;
+        font-size: .8rem;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    #skills .skill-tags li {
+        transition: none;
+    }
+}
+
 </style>
 </head>
 <body>
@@ -311,22 +377,63 @@ img{display:block;max-width:100%}a{color:inherit}button{font:inherit}
   </div>
 </div>
 </div></section>
-<section class="section section-rule" id="about"><div class="container">
-<div class="section-heading"><div><p class="eyebrow">01 / About</p><h2>Curiosity, structure and<br/>follow-through.</h2></div></div>
-<div class="about-grid">
-<h3 class="about-lead">I like getting close to the problem before getting attached to a solution.</h3>
-<div class="about-body"><p>Good product work starts by understanding the people, process and business outcome behind a request.</p>
-<p>My background brings together product development and business analysis, with exposure to banking and fintech environments. I enjoy understanding how a workflow works today, where users or teams experience friction, and what a better experience needs to achieve.</p>
-<p>From stakeholder conversations and requirement definition to process mapping, UAT and delivery coordination, I focus on making complex work clear and actionable for the people involved.</p>
-<div class="about-points">
-<div class="about-point"><strong>Understand first</strong><span>Clarify user needs, context and constraints.</span></div>
-<div class="about-point"><strong>Make it actionable</strong><span>Translate ambiguity into clear scope and requirements.</span></div>
-<div class="about-point"><strong>Work together</strong><span>Align business, design and engineering teams.</span></div>
-<div class="about-point"><strong>Learn and improve</strong><span>Use feedback and evidence to refine decisions.</span></div>
-</div>
-</div>
-</div>
-</div></section>
+<section class="section section-rule" id="about">
+  <div class="container">
+
+    <p class="eyebrow">01 / About</p>
+
+    <div class="about-grid">
+
+      <div class="about-intro">
+        <h2>
+          Curiosity, structure and<br>
+          follow-through.
+        </h2>
+
+        <h3 class="about-lead">
+          I like getting close to the problem before
+          getting attached to a solution.
+        </h3>
+      </div>
+
+      <div class="about-body">
+
+        <p>Good product work starts by understanding the people, process and business outcome behind a request.</p>
+
+        <p>My background brings together product development and business analysis, with exposure to banking and fintech environments. I enjoy understanding how a workflow works today, where users or teams experience friction, and what a better experience needs to achieve.</p>
+
+        <p>From stakeholder conversations and requirement definition to process mapping, UAT and delivery coordination, I focus on making complex work clear and actionable for the people involved.</p>
+
+      </div>
+
+    </div>
+
+    <div class="about-points">
+
+      <div class="about-point">
+        <strong>Understand first</strong>
+        <span>Clarify user needs, context and constraints.</span>
+      </div>
+
+      <div class="about-point">
+        <strong>Make it actionable</strong>
+        <span>Translate ambiguity into clear scope and requirements.</span>
+      </div>
+
+      <div class="about-point">
+        <strong>Work together</strong>
+        <span>Align business, design and engineering teams.</span>
+      </div>
+
+      <div class="about-point">
+        <strong>Learn and improve</strong>
+        <span>Use feedback and evidence to refine decisions.</span>
+      </div>
+
+    </div>
+
+  </div>
+</section>
 <section class="section section-rule" id="experience"><div class="container">
 <div class="section-heading"><div><p class="eyebrow">02 / Experience</p><h2>Business context. Product execution.</h2></div><p>My professional focus is translating business needs into practical digital product work.</p></div>
 <article class="experience-card">
@@ -355,15 +462,138 @@ img{display:block;max-width:100%}a{color:inherit}button{font:inherit}
 </div>
 <p class="portfolio-note">Project descriptions are concise portfolio summaries. Add detailed, verified contributions and outcomes before presenting them as complete case studies.</p>
 </div></section>
-<section class="section section-rule" id="skills"><div class="container">
-<div class="section-heading"><div><p class="eyebrow">04 / Toolkit</p><h2>Skills I bring to the work.</h2></div><p>A practical mix of product, analysis, delivery and technology capabilities.</p></div>
-<div class="skills-grid">
-<article class="skill-card"><div class="skill-icon icon-blue"><svg viewbox="0 0 24 24"><path d="M4 5h16M4 12h10M4 19h7"></path><circle cx="17" cy="12" r="3"></circle><circle cx="14" cy="19" r="2"></circle></svg></div><h3>Product &amp; core skills</h3><p>Agile, Scrum, PRD, BRD, SDLC, Product Discovery, User Stories, Acceptance Criteria, Backlog Management, Stakeholder Engagement, User Journey Mapping &amp; Flow Design, Gap Analysis, Root Cause Analysis</p></article>
-<article class="skill-card"><div class="skill-icon icon-teal"><svg viewbox="0 0 24 24"><path d="M4 19V5M4 19h17"></path><path d="m7 15 4-4 3 2 6-7"></path></svg></div><h3>Analytics &amp; data</h3><p>SQL, Python (Data Analysis), Power BI, Looker Studio, Excel, GA4, Google Tag Manager, A/B Testing, KPI Tracking, Mixpanel</p></article>
-<article class="skill-card"><div class="skill-icon icon-violet"><svg viewbox="0 0 24 24"><rect height="15" rx="2" width="18" x="3" y="4"></rect><path d="M7 8h10M7 12h6M9 19v2m6-2v2"></path></svg></div><h3>Tools &amp; platforms</h3><p>Figma, Jira, ClickUp, Asana, AWS, HubSpot, Lucidchart, OpenAI, Mermaid, VWO</p></article>
-<article class="skill-card"><div class="skill-icon icon-orange"><svg viewbox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3"></path><circle cx="12" cy="12" r="6"></circle><path d="m9.5 12 1.7 1.7 3.5-3.7"></path></svg></div><h3>Ways of working</h3><p>Structured Communication, Analytical Thinking, Problem Solving, Cross-functional Collaboration, Execution Discipline</p></article>
-</div>
-</div></section><section class="section section-rule" id="certifications"><div class="container"><div class="section-heading"><div><p class="eyebrow">05 / Certifications</p><h2>Learning &amp; certifications.</h2></div></div><div aria-label="Certifications" class="cert-list">
+        
+
+<section class="section section-rule" id="skills">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">04 / Toolkit</p>
+        <h2>Skills I bring to the work.</h2>
+      </div>
+      <p>A practical mix of product, analysis, delivery and technology capabilities.</p>
+    </div>
+
+    <div class="skills-grid">
+
+      <!-- Product & Core Skills -->
+
+      <article class="skill-card">
+
+        <div class="skill-icon icon-blue">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 5h16M4 12h10M4 19h7"></path>
+            <circle cx="17" cy="12" r="3"></circle>
+            <circle cx="14" cy="19" r="2"></circle>
+          </svg>
+        </div>
+
+        <h3>Product &amp; core skills</h3>
+
+        <ul class="skill-tags">
+          <li>Agile</li>
+          <li>Scrum</li>
+          <li>PRD</li>
+          <li>BRD</li>
+          <li>SDLC</li>
+          <li>Product Discovery</li>
+          <li>User Stories</li>
+          <li>Acceptance Criteria</li>
+          <li>Backlog Management</li>
+          <li>Stakeholder Engagement</li>
+          <li>User Journey Mapping &amp; Flow Design</li>
+          <li>Gap Analysis</li>
+          <li>Root Cause Analysis</li>
+        </ul>
+
+      </article>
+
+      <!-- Analytics & Data -->
+
+      <article class="skill-card">
+
+        <div class="skill-icon icon-teal">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 19V5M4 19h17"></path>
+            <path d="m7 15 4-4 3 2 6-7"></path>
+          </svg>
+        </div>
+
+        <h3>Analytics &amp; data</h3>
+
+        <ul class="skill-tags">
+          <li>SQL</li>
+          <li>Python (Data Analysis)</li>
+          <li>Power BI</li>
+          <li>Looker Studio</li>
+          <li>Excel</li>
+          <li>GA4</li>
+          <li>Google Tag Manager</li>
+          <li>A/B Testing</li>
+          <li>KPI Tracking</li>
+          <li>Mixpanel</li>
+        </ul>
+
+      </article>
+
+      <!-- Tools & Platforms -->
+
+      <article class="skill-card">
+
+        <div class="skill-icon icon-violet">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect height="15" rx="2" width="18" x="3" y="4"></rect>
+            <path d="M7 8h10M7 12h6M9 19v2m6-2v2"></path>
+          </svg>
+        </div>
+
+        <h3>Tools &amp; platforms</h3>
+
+        <ul class="skill-tags">
+          <li>Figma</li>
+          <li>Jira</li>
+          <li>ClickUp</li>
+          <li>Asana</li>
+          <li>AWS</li>
+          <li>HubSpot</li>
+          <li>Lucidchart</li>
+          <li>OpenAI</li>
+          <li>Mermaid</li>
+          <li>VWO</li>
+        </ul>
+
+      </article>
+
+      <!-- Ways of Working -->
+
+      <article class="skill-card">
+
+        <div class="skill-icon icon-orange">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3v3m0 12v3M3 12h3m12 0h3"></path>
+            <circle cx="12" cy="12" r="6"></circle>
+            <path d="m9.5 12 1.7 1.7 3.5-3.7"></path>
+          </svg>
+        </div>
+
+        <h3>Ways of working</h3>
+
+        <ul class="skill-tags">
+          <li>Structured Communication</li>
+          <li>Analytical Thinking</li>
+          <li>Problem Solving</li>
+          <li>Cross-functional Collaboration</li>
+          <li>Execution Discipline</li>
+        </ul>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+        
+<section class="section section-rule" id="certifications"><div class="container"><div class="section-heading"><div><p class="eyebrow">05 / Certifications</p><h2>Learning &amp; certifications.</h2></div></div><div aria-label="Certifications" class="cert-list">
 <span class="cert"><span class="cert-dot"></span>Top 5% Upraised Product Management Test</span>
 <span class="cert"><span class="cert-dot"></span>AI for Product Management · Pendo.io</span>
 <span class="cert"><span class="cert-dot"></span>Product-Led Growth · Pendo.io</span>
@@ -390,8 +620,9 @@ img{display:block;max-width:100%}a{color:inherit}button{font:inherit}
 </div>
 </div></section>
 <section class="section section-rule" id="contact"><div class="container">
+ <p class="eyebrow">09 / Get in touch</p>
 <div class="contact-panel">
-<div><p class="eyebrow">09 / Get in touch</p><h2>Let's build something <span>meaningful.</span></h2><p>Open to thoughtful conversations about product opportunities, digital businesses, fintech and solving real user problems.</p><a class="contact-email" href="mailto:jaiminbhojani757@gmail.com">jaiminbhojani757@gmail.com</a></div>
+<div><h2>Let's build something <span>meaningful.</span></h2><p>Open to thoughtful conversations about product opportunities, digital businesses, fintech and solving real user problems.</p><a class="contact-email" href="mailto:jaiminbhojani757@gmail.com">jaiminbhojani757@gmail.com</a></div>
 <div class="contact-links"><a aria-label="Open Jaimin's LinkedIn profile" class="social-link linkedin" href="https://www.linkedin.com/in/jaimin-bhojani-2993281b8" rel="noopener noreferrer" target="_blank">
 <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V8.99h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.26 2.37 4.26 5.46v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V8.99h3.56v11.46ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.44c.98 0 1.79-.77 1.79-1.73V1.73C24 .77 23.2 0 22.22 0Z"></path></svg>
     LinkedIn
